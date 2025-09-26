@@ -1,0 +1,12 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio / Rider / VS Code
+*.user
+*.suo
+*.vs
+*.vscode/
+
+# Docker local files
+*.env
